@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>app name</title>
+    <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/control_utils/control_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+
+  <body>
+    <div class="app">
+      <h1>Fruit Ninja</h1>
+      <div class="button">
+      <button id="start">Start Game</button>
+      <button id="reset">Reset Game</button>
+      </div>
+      <h4 id="scoreText">Lives:</h4>
+      <h4 id="sliced">Fruits Sliced: 0</h4>
+      <div class= "score"><img src="FullHearts.png"> </div>
+      <div class="videoElement">
+    <video class="webcam"></video>
+    <canvas class="output_canvas" width="1280" height="1000"></canvas>
+    </div> 
+    </div>
+    <script src="script.js"></script>
+    <script type= "module" src="main.js"></script>
+  </body>
+</html>
